@@ -1,0 +1,20 @@
+# Local corpus registry. Paths are relative to the repository root.
+# These entries describe where data came from; they are not a claim that a corpus
+# is legally cleared for training or redistribution.
+
+[[corpus]]
+id = "terrificluau-opensource"
+path = "<path-to-terrificluau>/opensource"
+extensions = [".lua"]
+upstream = "https://github.com/matpatz/terrificluau"
+revision = "cca15fc120dfcb88093393d6d1c333536fa137db"
+corpus_dir = "opensource"
+license = "unverified"
+use = "local-evaluation-and-experimentation"
+notes = """
+The upstream project is GPL-3.0-only. Its CONTRIBUTING.md says opensource/ is a
+readability category, "not a statement about their license", and that the folder has
+588 readable Lua scripts. Individual script origins/licenses are not recorded.
+Do not redistribute the scripts or treat them as cleared training data yet.
+"""
+
