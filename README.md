@@ -122,7 +122,6 @@ If you want to run tests, inspect the pipeline, or train models yourself:
   - [AI Pipeline & Training Guide](ai/README.md)
   - [Architecture](docs/architecture.md) & [Workflow](docs/workflow.md)
   - [Experiment Records](docs/experiments-v1-xl.md) & [Benchmark Notes](docs/benchmark.md)
-  - [Project Handoff & Current State](HANDOFF.md)
 
 ## License
 

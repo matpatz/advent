@@ -1,39 +1,15 @@
 # Python
 __pycache__/
 *.py[cod]
-.venv/
-venv/
 ai/.deps/
-.pytest_cache/
-.ruff_cache/
-.mypy_cache/
-*.egg-info/
-dist/
-build/
 
-# Local datasets, checkpoints, predictions, and reports
+# Local datasets and model artifacts
 /data/*
 !/data/README.md
 /artifacts/*
 !/artifacts/README.md
 
-# Secrets and local configuration
-.env
-.env.*
-!.env.example
-
-# Future JavaScript/Cloudflare app
-node_modules/
-.wrangler/
-.dev.vars
-
-# Editors and OS
-.idea/
-.history/
-.DS_Store
-Thumbs.db
-
-# Temporary / build / extension artifacts
-.tmp_tok/
-*.vsix
+# Local / private files
+HANDOFF.md
+.vscode/
 vscode-advent-renamer/
